@@ -40,7 +40,12 @@ The firmware was developed through five progressive stages, allowing individual 
 | Task 4B – Serial Motor Control | Motor speed control through commands transmitted from a computer. |
 | Task 4C – Closed-Loop Control | Integration of IMU feedback, radio commands, and physical motor control. |
 | Task 5 – PID Flight Controller | Implementation of a non-blocking, real-time PID controller with safety arming and integral anti-windup. |
+## Roll & Pitch PID Tests
 
+### Roll Test
+(https://www.dropbox.com/scl/fi/3nyrwsegqtu2dyerawglw/Roll-Test.mp4?rlkey=vd1uc6nikvqm62tu9pq4v0iho&st=rbhj1fla&dl=0)
+### Pitch Test
+(https://www.dropbox.com/scl/fi/6akky6vacggl4wnnjj9nr/Pitch-Test.mp4?rlkey=q9e4qlkgbtic9v93d5b8iy4ar&st=5hclua2n&dl=0)
 ## Project Status
 
 Roll and pitch PID controllers have been successfully tuned and validated through single-axis bench testing, demonstrating stable attitude regulation and disturbance rejection.
