@@ -1,4 +1,5 @@
 # Quadrotor Drone – Embedded Flight Control System
+<img width="677" height="413" alt="image" src="https://github.com/user-attachments/assets/486783e3-785c-43bc-a168-4d806ff73e9c" />
 
 ## Project Overview
 
