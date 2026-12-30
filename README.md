@@ -27,6 +27,20 @@ The flight controller was programmed from scratch in bare-metal C, using direct 
 - Safety arming logic and integral anti-windup
 - Serial telemetry and diagnostics
 
+## Firmware Development & Task Codes
+
+The firmware was developed through five progressive stages, allowing individual subsystems to be tested before full system integration.
+
+| Task | Description |
+|---|---|
+| Task 1 – IMU | Sensor initialization, gyroscope calibration, and attitude estimation using a complementary filter. |
+| Task 2 – Radio Communication | Decoding FlySky i-BUS receiver signals using interrupt-driven UART communication. |
+| Task 3 – Motor Mixing | Implementation and simulation of Quad-X motor mixing and proportional control. |
+| Task 4A – ESC Calibration | Hardware PWM generation, ESC calibration, and direct motor control using the radio transmitter. |
+| Task 4B – Serial Motor Control | Motor speed control through commands transmitted from a computer. |
+| Task 4C – Closed-Loop Control | Integration of IMU feedback, radio commands, and physical motor control. |
+| Task 5 – PID Flight Controller | Implementation of a non-blocking, real-time PID controller with safety arming and integral anti-windup. |
+
 ## Project Status
 
 Roll and pitch PID controllers have been successfully tuned and validated through single-axis bench testing, demonstrating stable attitude regulation and disturbance rejection.
@@ -35,4 +49,12 @@ Yaw calibration, battery voltage monitoring, and free-flight validation remain u
 
 ## Engineering Skills Demonstrated
 
-Embedded C, AVR microcontroller programming, control theory, sensor fusion, mechanical design, rapid prototyping, hardware integration, and experimental testing.
+- Embedded C and bare-metal AVR programming
+- Microcontroller register manipulation
+- Interrupt-driven programming
+- Real-time embedded systems
+- PID control and sensor fusion
+- Serial communication protocols (UART, I2C, i-BUS)
+- Electromechanical system integration
+- Mechanical design and rapid prototyping
+- Experimental testing and troubleshooting
